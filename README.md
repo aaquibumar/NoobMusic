@@ -1,7 +1,7 @@
 # NoobMusic 🎵
 
 <p align="center">
-  <img src="assets/noobmusic-logo.webp" alt="NoobMusic neon green logo" width="180" />
+  <img src="assets/noobmusic-logo.svg" alt="NoobMusic neon green logo" width="180" />
 </p>
 
 <p align="center">
@@ -113,8 +113,8 @@ For email confirmation, set your Supabase Auth **Site URL** to your deployed app
 
 NoobMusic uses a dark interface with neon-green accents.
 
-- App logo: `assets/noobmusic-logo.webp`
-- GitHub social preview: `assets/noobmusic-social-preview.webp`
+- App logo: `assets/noobmusic-logo.svg`
+- GitHub social preview: `assets/noobmusic-social-preview.svg`
 
 ## 📁 Project structure
 
