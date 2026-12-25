@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c2ff43"/><stop offset="1" stop-color="#00d879"/></linearGradient><radialGradient id="bg"><stop stop-color="#14251a"/><stop offset="1" stop-color="#070a08"/></radialGradient><filter id="glow"><feGaussianBlur stdDeviation="18" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1280" height="640" fill="url(#bg)"/>
+<g opacity=".13" stroke="#8eff37" fill="none"><circle cx="1010" cy="320" r="245" stroke-width="2"/><circle cx="1010" cy="320" r="190" stroke-width="2"/><path d="M0 520Q400 250 780 510T1280 350" stroke-width="3"/></g>
+<g transform="translate(120 145)" filter="url(#glow)" fill="none" stroke="url(#g)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"><path d="M0 235V25l290 210V25"/><path d="M340 65v125"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="540" y="300" font-size="104" font-weight="800" letter-spacing="-5" fill="#f5fff6">Noob<tspan fill="#aaff36">Music</tspan></text><text x="548" y="382" font-size="35" letter-spacing="8" font-weight="700" fill="#aaff36">NO ADS. JUST MUSIC.</text><text x="548" y="450" font-size="23" fill="#aab7ac">DISCOVER · PLAY · CREATE YOUR SOUND</text></g>
+</svg>
