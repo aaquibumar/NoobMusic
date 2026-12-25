@@ -1,12 +1,16 @@
 # NoobMusic 🎵
 
 <p align="center">
+  <img src="assets/noobmusic-logo.webp" alt="NoobMusic neon green logo" width="180" />
+</p>
+
+<p align="center">
   <strong>No ads. Just music.</strong><br />
   A personal music-streaming experience built with React, Vite and Supabase.
 </p>
 
 <p align="center">
-  <a href="https://noobmusic.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-noobmusic.vercel.app-1DB954?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
+  <a href="https://noobmusic.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-noobmusic.vercel.app-39FF14?style=for-the-badge&logo=vercel&logoColor=black" alt="Live demo" /></a>
   <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 19" />
   <img src="https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
   <img src="https://img.shields.io/badge/Supabase-Backend-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
@@ -105,11 +109,19 @@ The browser app uses only the public anon/publishable key. Keep the YouTube API 
 
 For email confirmation, set your Supabase Auth **Site URL** to your deployed app URL and add the production URL to the allowed redirect URLs. For local development, add your local Vite URL as an additional redirect URL.
 
+## 🎨 Brand assets
+
+NoobMusic uses a dark interface with neon-green accents.
+
+- App logo: `assets/noobmusic-logo.webp`
+- GitHub social preview: `assets/noobmusic-social-preview.webp`
+
 ## 📁 Project structure
 
 ```text
 NoobMusic/
-├── public/             # Static assets
+├── assets/              # Project branding and social preview
+├── public/              # Static assets
 ├── src/
 │   ├── lib/             # Supabase client
 │   ├── App.jsx          # Main application
